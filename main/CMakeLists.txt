@@ -1,0 +1,24 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "sensors.c"
+        "ssd1306.c"
+        "gps.c"
+        "firebase.c"
+        "audio.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        driver
+        bt
+        esp_wifi
+        esp_event
+        esp_netif
+        nvs_flash
+        esp_http_client
+        esp_timer
+        mbedtls
+        fatfs
+        sdmmc
+        json
+)

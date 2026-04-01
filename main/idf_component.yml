@@ -1,0 +1,4 @@
+dependencies:
+  mp3_decoder:
+    git: https://github.com/chmorgan/esp-libhelix-mp3.git
+    version: "*"

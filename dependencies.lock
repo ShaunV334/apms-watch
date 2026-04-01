@@ -1,0 +1,20 @@
+dependencies:
+  idf:
+    source:
+      type: idf
+    version: 5.5.3
+  mp3_decoder:
+    component_hash: 45a789e4f3f8778dc1e67ba9f332b133e88cce82e0d1c0c3591856c3864950c9
+    dependencies:
+    - name: idf
+      version: '>=4.1.0'
+    source:
+      git: https://github.com/chmorgan/esp-libhelix-mp3.git
+      path: .
+      type: git
+    version: 585d7a6b40b5765f67cce47218639ff682c075e5
+direct_dependencies:
+- mp3_decoder
+manifest_hash: 026b4aef9c4e76ca23f9f7ec9838689b0a9cb8a66208eca8992b0373e114bd2a
+target: esp32
+version: 2.0.0
